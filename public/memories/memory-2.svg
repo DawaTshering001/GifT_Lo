@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Sample illustration: Cozy coffee date">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#3b1d5a"/>
+      <stop offset="60%" stop-color="#7c3e66"/>
+      <stop offset="100%" stop-color="#f3c5d8"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg2)"/>
+  <circle cx="300" cy="280" r="190" fill="#fde68a" opacity="0.14"/>
+  <!-- Two cozy cups -->
+  <rect x="175" y="295" width="95" height="90" rx="22" fill="#fff9fb" opacity="0.95"/>
+  <path d="M270 315 C295 315 295 360 270 360" fill="none" stroke="#fff9fb" stroke-width="10" stroke-linecap="round"/>
+  <rect x="330" y="295" width="95" height="90" rx="22" fill="#fbcfe8" opacity="0.95"/>
+  <path d="M425 315 C450 315 450 360 425 360" fill="none" stroke="#fbcfe8" stroke-width="10" stroke-linecap="round"/>
+  <ellipse cx="300" cy="400" rx="195" ry="22" fill="#160a2a" opacity="0.35"/>
+  <!-- Steam & heart -->
+  <path d="M222 270 Q208 240 225 215" fill="none" stroke="#fff9fb" stroke-width="5" stroke-linecap="round" opacity="0.7"/>
+  <path d="M378 270 Q392 240 375 215" fill="none" stroke="#fff9fb" stroke-width="5" stroke-linecap="round" opacity="0.7"/>
+  <path d="M300 235 C300 235 268 212 268 188 C268 175 278 165 290 165 C296 165 299 169 300 173 C301 169 304 165 310 165 C322 165 332 175 332 188 C332 212 300 235 300 235 Z" fill="#f472b6"/>
+  <text x="300" y="545" text-anchor="middle" fill="#fff9fb" font-family="Georgia, serif" font-size="22" opacity="0.85">Sample Illustration 02</text>
+</svg>

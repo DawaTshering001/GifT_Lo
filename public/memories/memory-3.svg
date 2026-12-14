@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Sample illustration: Golden hour horizon">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2e1065"/>
+      <stop offset="48%" stop-color="#a855f7" stop-opacity="0.75"/>
+      <stop offset="78%" stop-color="#f472b6"/>
+      <stop offset="100%" stop-color="#fde68a"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg3)"/>
+  <circle cx="300" cy="325" r="105" fill="#fff9fb" opacity="0.88"/>
+  <circle cx="300" cy="325" r="145" fill="#fde68a" opacity="0.24"/>
+  <path d="M0 375 Q150 350 300 375 T600 365 L600 600 L0 600 Z" fill="#1e1035" opacity="0.72"/>
+  <path d="M0 430 Q180 400 340 435 T600 420 L600 600 L0 600 Z" fill="#160a2a" opacity="0.85"/>
+  <path d="M250 375 H350" stroke="#fde68a" stroke-width="5" stroke-linecap="round" opacity="0.8"/>
+  <path d="M270 398 H330" stroke="#fbcfe8" stroke-width="4" stroke-linecap="round" opacity="0.65"/>
+  <text x="300" y="545" text-anchor="middle" fill="#fce7f3" font-family="Georgia, serif" font-size="22" opacity="0.85">Sample Illustration 03</text>
+</svg>

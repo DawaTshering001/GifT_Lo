@@ -1,0 +1,107 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #0d0618;
+    color: #fff9fb;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+    background: radial-gradient(circle at top center, #241242 0%, #160a2a 45%, #0d0618 100%);
+    min-height: 100vh;
+  }
+
+  /* Custom romantic scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0d0618;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #f472b6 0%, #a78bfa 100%);
+    border-radius: 9999px;
+  }
+}
+
+/* Glassmorphism & romantic card utilities */
+.glass-panel {
+  background: linear-gradient(
+    135deg,
+    rgba(255, 249, 251, 0.08) 0%,
+    rgba(196, 181, 253, 0.05) 100%
+  );
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(251, 207, 232, 0.18);
+}
+
+.glass-panel-strong {
+  background: linear-gradient(
+    145deg,
+    rgba(36, 18, 66, 0.88) 0%,
+    rgba(22, 10, 42, 0.94) 100%
+  );
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(251, 207, 232, 0.24);
+}
+
+.text-gradient-romantic {
+  background: linear-gradient(135deg, #fff9fb 0%, #fbcfe8 48%, #c4b5fd 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.paper-texture {
+  background-color: #fff8fb;
+  background-image:
+    radial-gradient(rgba(244, 114, 182, 0.06) 1px, transparent 0),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.95) 0%, rgba(253, 242, 248, 0.96) 100%);
+  background-size: 24px 24px, 100% 100%;
+}
+
+/* Subtle twinkling star animation for static accents */
+@keyframes softPulse {
+  0%,
+  100% {
+    opacity: 0.45;
+    transform: scale(0.95);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.06);
+  }
+}
+
+.animate-soft-pulse {
+  animation: softPulse 4s ease-in-out infinite;
+}
+
+/* Accessible focus outlines */
+button:focus-visible,
+a:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid #f472b6;
+  outline-offset: 3px;
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

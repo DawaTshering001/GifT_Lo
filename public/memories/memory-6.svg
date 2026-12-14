@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Sample illustration: Twin hearts in orbit">
+  <defs>
+    <linearGradient id="bg6" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e1035"/>
+      <stop offset="50%" stop-color="#6d28d9"/>
+      <stop offset="100%" stop-color="#db2777"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg6)"/>
+  <ellipse cx="300" cy="285" rx="185" ry="92" transform="rotate(-18 300 285)" fill="none" stroke="#fbcfe8" stroke-width="2.5" stroke-dasharray="7 7" opacity="0.7"/>
+  <ellipse cx="300" cy="285" rx="185" ry="92" transform="rotate(18 300 285)" fill="none" stroke="#ddd6fe" stroke-width="2.5" stroke-dasharray="7 7" opacity="0.7"/>
+  <path d="M300 345 C300 345 225 294 225 242 C225 214 248 192 275 192 C289 192 297 200 300 208 C303 200 311 192 325 192 C352 192 375 214 375 242 C375 294 300 345 300 345 Z" fill="#fff9fb"/>
+  <circle cx="145" cy="220" r="9" fill="#fde68a"/>
+  <circle cx="465" cy="340" r="9" fill="#f472b6"/>
+  <text x="300" y="545" text-anchor="middle" fill="#fff9fb" font-family="Georgia, serif" font-size="22" opacity="0.85">Sample Illustration 06</text>
+</svg>
